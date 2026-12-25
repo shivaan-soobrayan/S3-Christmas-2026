@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -49,12 +49,19 @@
                 A little Christmas magic, powered by a lot of technology.
             </p>
 
+            <!-- CHRISTMAS IMAGE -->
             <div class="hero-image-container">
                 <img
-                    src="images/christmas-scene.png"
+                    src="./images/christmas-scene.png"
                     alt="Santa Claus and Robot Santa in a futuristic Christmas world"
                     class="hero-image"
+                    loading="eager"
+                    onerror="this.style.display='none'; document.getElementById('imageError').style.display='block';"
                 >
+
+                <p id="imageError" style="display:none; color:#ffd77a; padding:20px;">
+                    CHRISTMAS IMAGE NOT FOUND — CHECK THE IMAGES FOLDER.
+                </p>
             </div>
 
             <div class="hero-message">
@@ -76,7 +83,6 @@
             <p class="launch-caption">ONE BUTTON. A LITTLE CHRISTMAS MAGIC.</p>
 
         </section>
-
 
         <!-- CHRISTMAS EXPERIENCE -->
         <section id="experience" class="experience hidden">
@@ -134,12 +140,10 @@
 
     </main>
 
-
     <!-- SOUND CONTROL -->
     <button id="soundToggle" class="sound-toggle" aria-label="Toggle sound">
         🔊 SOUND ON
     </button>
-
 
     <!-- FOOTER -->
     <footer class="footer">
@@ -158,3 +162,4 @@
 
 </body>
 </html>
+```
