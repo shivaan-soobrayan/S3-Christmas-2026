@@ -1,0 +1,160 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#071426">
+    <title>S³ Technologies | Christmas 2026</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <canvas id="snowCanvas"></canvas>
+    <div class="ambient-glow"></div>
+
+    <!-- HEADER -->
+    <header class="topbar">
+        <div class="brand">
+            <span class="brand-symbol">S³</span>
+            <div class="brand-text">
+                <span class="brand-name">TECHNOLOGIES</span>
+                <span class="brand-tagline">POWERING CHRISTMAS MAGIC</span>
+            </div>
+        </div>
+
+        <div class="status">
+            <span class="status-light"></span>
+            NORTH POLE SYSTEM ONLINE
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+
+            <div class="eyebrow">
+                <span>✦</span> A SPECIAL CHRISTMAS TRANSMISSION <span>✦</span>
+            </div>
+
+            <h1>
+                <span class="christmas-word">MERRY</span>
+                <span class="christmas-word">CHRISTMAS</span>
+                <span class="year">2026</span>
+            </h1>
+
+            <p class="hero-subtitle">
+                A little Christmas magic, powered by a lot of technology.
+            </p>
+
+            <div class="hero-image-container">
+                <img
+                    src="images/christmas-scene.png"
+                    alt="Santa Claus and Robot Santa in a futuristic Christmas world"
+                    class="hero-image"
+                >
+            </div>
+
+            <div class="hero-message">
+                <span class="message-line"></span>
+                <p>
+                    THE NORTH POLE HAS CONNECTED.
+                    <br>
+                    YOUR CHRISTMAS EXPERIENCE AWAITS.
+                </p>
+                <span class="message-line"></span>
+            </div>
+
+            <button id="launchButton" class="launch-button">
+                <span class="button-icon">✦</span>
+                INITIATE CHRISTMAS EXPERIENCE
+                <span class="button-arrow">→</span>
+            </button>
+
+            <p class="launch-caption">ONE BUTTON. A LITTLE CHRISTMAS MAGIC.</p>
+
+        </section>
+
+
+        <!-- CHRISTMAS EXPERIENCE -->
+        <section id="experience" class="experience hidden">
+
+            <div class="section-label">
+                <span class="status-light"></span>
+                S³ CHRISTMAS SYSTEM
+            </div>
+
+            <h2>PREPARING YOUR SURPRISE</h2>
+
+            <div id="diagnostics" class="diagnostics">
+                <p>INITIALISING CHRISTMAS SYSTEM...</p>
+            </div>
+
+            <div id="countdown" class="countdown"></div>
+
+            <div id="gift" class="hologram-gift hidden">
+                <div class="gift-container">
+                    <div class="gift-bow">🎀</div>
+                    <div class="gift-box">
+                        <div class="gift-ribbon"></div>
+                    </div>
+                </div>
+                <p>CHRISTMAS SURPRISE DETECTED</p>
+            </div>
+
+            <!-- FINAL REVEAL -->
+            <div id="reveal" class="reveal hidden">
+
+                <div class="reveal-decoration">✦ ❄ ✦</div>
+
+                <h2>MERRY CHRISTMAS!</h2>
+
+                <p class="reveal-message">
+                    May your Christmas be filled with happiness,
+                    laughter, unforgettable memories and a little magic.
+                </p>
+
+                <div class="santa-signature">
+                    <span>WITH CHRISTMAS MAGIC FROM</span>
+                    <strong>SHIVAAN SOOBRAYAN</strong>
+                    <span class="signature-company">S³ TECHNOLOGIES</span>
+                </div>
+
+                <div class="replay-container">
+                    <button id="replayButton" class="replay-button">
+                        ↻ EXPERIENCE AGAIN
+                    </button>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- SOUND CONTROL -->
+    <button id="soundToggle" class="sound-toggle" aria-label="Toggle sound">
+        🔊 SOUND ON
+    </button>
+
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="footer-line"></div>
+
+        <p>
+            <span>✦</span> MADE WITH CHRISTMAS MAGIC <span>✦</span>
+        </p>
+
+        <strong>S³ TECHNOLOGIES</strong>
+
+        <small>CHRISTMAS TRANSMISSION · 2026</small>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
